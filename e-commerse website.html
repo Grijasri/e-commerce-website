@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEZ - Online Shopping</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: floralwhite;
+    }
+
+    header {
+        background-color: purple;
+        padding: 15px;
+        color: white;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        background-color: purple;
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: white;
+    }
+
+    .hero {
+        background-color: purple;
+        padding: 40px;
+        text-align: center;
+        font-size: 26px;
+        font-weight: bold;
+        color: white;
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        padding: 30px;
+    }
+
+    .card {
+        background-color: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+        text-align: center;
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .card button {
+        background-color: purple;
+        border: none;
+        padding: 10px 15px;
+        margin-top: 10px;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .card button:hover {
+        background-color: purple;
+    }
+    .container {
+        width: 350px;
+        margin: 30px auto;
+        background-color: white;
+        padding: 20px;
+        box-shadow: 0 0 10px gray;
+        border-radius: 10px;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid gray;
+        border-radius: 5px;
+    }
+    footer {
+        background-color: purple;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+
+<header>ShopEZ - Your Friendly Online Store</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#login">Login</a>
+    <a href="#register">Register</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#about">About</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">Great Offers | Fast Delivery | Trusted Shopping</div>
+
+<!-- PRODUCTS -->
+<h2 style="text-align:center; color:purple;" id="products">Trending Products</h2>
+
+<div class="products">
+
+    <!-- PRODUCT 1 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/200x180?text=Smartphone" alt="product image">
+        <h3>Smartphone X20</h3>
+        <p>₹12,999</p>
+        <button onclick="addOrder('Smartphone X20')">Add to Cart</button>
+        <button onclick="addWishlist('Smartphone X20')">Wishlist</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/200x180?text=Headphones" alt="product image">
+        <h3>Wireless Headphones</h3>
+        <p>₹1,499</p>
+        <button onclick="addOrder('Wireless Headphones')">Add to Cart</button>
+        <button onclick="addWishlist('Wireless Headphones')">Wishlist</button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/200x180?text=Laptop" alt="product image">
+        <h3>Laptop ProBook</h3>
+        <p>₹34,999</p>
+        <button onclick="addOrder('Laptop ProBook')">Add to Cart</button>
+        <button onclick="addWishlist('Laptop ProBook')">Wishlist</button>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/200x180?text=Shoes" alt="product image">
+        <h3>Sports Shoes</h3>
+        <p>₹899</p>
+        <button onclick="addOrder('Sports Shoes')">Add to Cart</button>
+        <button onclick="addWishlist('Sports Shoes')">Wishlist</button>
+    </div>
+
+    <!-- NEW PRODUCT 5 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/200x180?text=Smart+Watch" alt="product image">
+        <h3>Smart Watch</h3>
+        <p>₹1,999</p>
+        <button onclick="addOrder('Smart Watch')">Add to Cart</button>
+        <button onclick="addWishlist('Smart Watch')">Wishlist</button>
+    </div>
+
+    <!-- NEW PRODUCT 6 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/200x180?text=Bag" alt="product image">
+        <h3>Travel Backpack</h3>
+        <p>₹699</p>
+        <button onclick="addOrder('Travel Backpack')">Add to Cart</button>
+        <button onclick="addWishlist('Travel Backpack')">Wishlist</button>
+    </div>
+
+    <!-- NEW PRODUCT 7 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/200x180?text=Keyboard" alt="product image">
+        <h3>Mechanical Keyboard</h3>
+        <p>₹1,299</p>
+        <button onclick="addOrder('Mechanical Keyboard')">Add to Cart</button>
+        <button onclick="addWishlist('Mechanical Keyboard')">Wishlist</button>
+    </div>
+
+    <!-- NEW PRODUCT 8 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/200x180?text=Perfume" alt="product image">
+        <h3>Royal Perfume</h3>
+        <p>₹499</p>
+        <button onclick="addOrder('Royal Perfume')">Add to Cart</button>
+        <button onclick="addWishlist('Royal Perfume')">Wishlist</button>
+    </div>
+</div>
+
+<!-- LOGIN FORM -->
+<div class="container" id="login">
+    <h2>Login</h2>
+    <input type="text" id="loginUser" placeholder="Enter username">
+    <input type="password" id="loginPass" placeholder="Enter password">
+    <button onclick="validateLogin()" style="background-color:darkorange; color:white; padding:10px; width:100%;">Login</button>
+</div>
+
+<!-- REGISTER FORM -->
+<div class="container" id="register">
+    <h2>Register</h2>
+    <input type="text" id="regName" placeholder="Full Name">
+    <input type="email" id="regEmail" placeholder="Email">
+    <input type="password" id="regPass" placeholder="Password">
+    <button onclick="validateRegister()" style="background-color:darkorange; color:white; padding:10px; width:100%;">Register</button>
+</div>
+
+<!-- CONTACT SECTION -->
+<div class="container" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@shopez.com</p>
+    <p>Customer Care: +91 9876543210</p>
+</div>
+
+<!-- ABOUT -->
+<div class="container" id="about">
+    <h2>About ShopEZ</h2>
+    <p>ShopEZ is a simple student-created demo E-Commerce website for academic purposes.</p>
+</div>
+
+<footer>© 2025 ShopEZ • Student Project</footer>
+
+<script>
+let orders = [];
+let wishlist = [];
+
+function addOrder(item) {
+    orders.push(item);
+    alert(item + " added to cart!");
+}
+
+function addWishlist(item) {
+    wishlist.push(item);
+    alert(item + " added to wishlist!");
+}
+
+function validateLogin() {
+    let user = document.getElementById("loginUser").value;
+    let pass = document.getElementById("loginPass").value;
+
+    if (user === "" || pass === "") {
+        alert("All fields required!");
+    } else {
+        alert("Login successful!");
+    }
+}
+
+function validateRegister() {
+    let name = document.getElementById("regName").value;
+    let email = document.getElementById("regEmail").value;
+    let pass = document.getElementById("regPass").value;
+
+    if (!name || !email || !pass) {
+        alert("Please fill all fields!");
+    } else {
+        alert("Registration successful!");
+    }
+}
+</script>
+
+</body>
+</html>
